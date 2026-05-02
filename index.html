@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guerreiro Alagoano - Folguedo Tradicional de Alagoas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+
+        body {
+            background-color: #fdf6e3;
+            color: #2b2b2b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #b91c1c 0%, #1e3a8a 100%);
+            color: #fff8dc;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 6px solid #f4c542;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.15rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: #fff8dc;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f4c542;
+        }
+
+        section {
+            max-width: 1050px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 35px;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-top: 4px solid #f4c542;
+        }
+
+        section h2 {
+            color: #1e3a8a;
+            margin-bottom: 18px;
+            font-size: 1.8rem;
+            border-left: 6px solid #b91c1c;
+            padding-left: 14px;
+        }
+
+        section p {
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+
+        .cordoes {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 290px;
+            padding: 25px;
+            border-radius: 6px;
+            color: #fff8dc;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            border-bottom: 2px solid rgba(255,248,220,0.4);
+            padding-bottom: 8px;
+        }
+
+        .card p {
+            color: #fff8dc;
+        }
+
+        .encarnado {
+            background: linear-gradient(160deg, #b91c1c 0%, #7f1d1d 100%);
+        }
+
+        .azul {
+            background: linear-gradient(160deg, #1e3a8a 0%, #1e1b4b 100%);
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .personagens {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .personagem {
+            background-color: #fdf6e3;
+            padding: 18px;
+            border-radius: 4px;
+            border-left: 4px solid #f4c542;
+        }
+
+        .personagem h4 {
+            color: #b91c1c;
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        .personagem p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #fff8dc;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            border-top: 6px solid #f4c542;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+
+        .destaque {
+            color: #b91c1c;
+            font-weight: bold;
+        }
+
+        .destaque-azul {
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+
+        .citacao {
+            font-style: italic;
+            background-color: #fdf6e3;
+            padding: 18px 22px;
+            border-left: 4px solid #b91c1c;
+            margin: 20px 0;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.9rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px 10px;
+                font-size: 0.85rem;
+            }
+
+            section {
+                padding: 22px;
+                margin: 18px 12px;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>O Guerreiro Alagoano</h1>
+        <p>Conheça um dos folguedos mais tradicionais do estado de Alagoas, marcado pela disputa entre os cordões Encarnado e Azul</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#historia">História</a>
+        <a href="#cordoes">Os Cordões</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#apresentacoes">Apresentações</a>
+        <a href="#cultura">Cultura</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre o Guerreiro</h2>
+        <p>
+            O <span class="destaque">Guerreiro Alagoano</span> é uma das mais ricas manifestações da cultura popular do estado de Alagoas,
+            reconhecido como Patrimônio Cultural Imaterial. Trata-se de um folguedo dramático-musical
+            que reúne canto, dança, vestimentas suntuosas e a presença marcante de personagens simbólicos.
+        </p>
+        <p>
+            Diferente de muitos folguedos do Nordeste, o Guerreiro tem como uma de suas marcas a divisão em dois grupos rivais:
+            o <span class="destaque">Cordão Encarnado</span> e o <span class="destaque-azul">Cordão Azul</span>, que se enfrentam de forma
+            simbólica em apresentações ricas em coreografias, versos improvisados e performances dos personagens fantasiados.
+        </p>
+    </section>
+
+    <section id="historia">
+        <h2>História e Origem</h2>
+        <p>
+            As raízes do Guerreiro Alagoano se entrelaçam com a história do Brasil colonial, mesclando elementos das tradições
+            indígenas, africanas e europeias que moldaram a identidade do povo alagoano. Pesquisadores apontam que o folguedo
+            tem influência direta dos antigos reisados e cordões de carnaval, ganhando, ao longo do século XX, características
+            próprias do interior de Alagoas.
+        </p>
+        <p>
+            Tradicionalmente apresentado nos meses de dezembro e janeiro, o Guerreiro está ligado às festividades natalinas e
+            de Reis, sendo levado de porta em porta ou apresentado em praças públicas. Com o passar das décadas, o folguedo
+            tornou-se símbolo de resistência cultural, sendo valorizado por mestres populares, instituições culturais e
+            secretarias de cultura municipais e estaduais.
+        </p>
+        <div class="citacao">
+            "O Guerreiro é a alma do povo alagoano em forma de canto e dança." — Mestres da cultura popular
+        </div>
+    </section>
+
+    <section id="cordoes">
+        <h2>Os Cordões Rivais</h2>
+        <p>
+            A disputa simbólica entre os dois cordões é o coração do Guerreiro. Cada lado possui sua bandeira,
+            seu mestre, seus contramestres e seu repertório próprio de loas (versos cantados). A rivalidade é
+            festiva, respeitosa e celebrada por toda a comunidade.
+        </p>
+
+        <div class="cordoes">
+            <div class="card encarnado">
+                <h3>Cordão Encarnado</h3>
+                <p>
+                    Marcado pela cor vermelha, o Encarnado é conhecido pela energia vibrante de suas apresentações,
+                    pela força dos versos cantados pelo mestre e pela imponência dos figurinos. Seus integrantes
+                    desfilam com fitas, espelhos e adornos que refletem a luz, criando um espetáculo visual marcante.
+                </p>
+            </div>
+
+            <div class="card azul">
+                <h3>Cordão Azul</h3>
+                <p>
+                    Representado pela cor azul, o Cordão Azul é reconhecido pela elegância de suas coreografias,
+                    pela riqueza dos seus bordados e pela tradição transmitida entre gerações de brincantes.
+                    Seus mestres são referências respeitadas em todo o circuito da cultura popular alagoana.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="personagens">
+        <h2>Personagens Tradicionais</h2>
+        <p>
+            O Guerreiro reúne uma galeria de personagens simbólicos, cada um com função, indumentária e
+            performance próprias dentro do folguedo:
+        </p>
+
+        <div class="personagens">
+            <div class="personagem">
+                <h4>Mestre</h4>
+                <p>Líder do cordão, responsável por entoar as loas e conduzir as apresentações com versos improvisados.</p>
+            </div>
+            <div class="personagem">
+                <h4>Contramestre</h4>
+                <p>Auxilia o mestre nos cantos e responde aos seus versos, criando o diálogo musical do folguedo.</p>
+            </div>
+            <div class="personagem">
+                <h4>Índio / Caboclo</h4>
+                <p>Personagem que homenageia as raízes indígenas, vestido com cocares, plumas e instrumentos rituais.</p>
+            </div>
+            <div class="personagem">
+                <h4>Mateus</h4>
+                <p>Figura cômica do folguedo, que diverte o público com gestos exagerados e improvisos.</p>
+            </div>
+            <div class="personagem">
+                <h4>Catirina</h4>
+                <p>Companheira do Mateus, contribui para o tom satírico e popular da apresentação.</p>
+            </div>
+            <div class="personagem">
+                <h4>Embaixador</h4>
+                <p>Representante de cada cordão, responsável pelos desafios cantados entre os grupos rivais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="apresentacoes">
+        <h2>Apresentações e Roteiro</h2>
+        <p>
+            As apresentações do Guerreiro seguem um roteiro tradicional, transmitido oralmente entre as gerações,
+            e duram em média de uma a duas horas. As principais partes incluem:
+        </p>
+        <ul>
+            <li><strong>Abertura</strong> — entrada do cordão com cantoria e bandeira erguida.</li>
+            <li><strong>Loas de saudação</strong> — versos dirigidos aos donos da casa ou ao público presente.</li>
+            <li><strong>Embaixadas</strong> — desafios cantados entre os embaixadores dos cordões rivais.</li>
+            <li><strong>Apresentação dos personagens</strong> — Mateus, Catirina, Índio e demais figuras simbólicas.</li>
+            <li><strong>Coreografias coletivas</strong> — danças circulares e em fileiras com toda a brincante.</li>
+            <li><strong>Encerramento</strong> — despedida cantada e agradecimento à comunidade anfitriã.</li>
+        </ul>
+    </section>
+
+    <section id="cultura">
+        <h2>Cultura, Turismo e Valorização</h2>
+        <p>
+            Além de manifestação artística, o Guerreiro é vetor de movimentação econômica em diversos
+            municípios alagoanos. As apresentações reúnem público local e turistas, geram trabalho para
+            costureiras, bordadeiras, artesãos, músicos e mestres populares, fortalecendo cadeias inteiras
+            da economia criativa do estado.
+        </p>
+        <p>
+            Iniciativas de fomento, como editais públicos, registros audiovisuais, oficinas em escolas e
+            apoio das fundações de cultura, têm sido fundamentais para preservar a memória do folguedo e
+            garantir sua transmissão às novas gerações. Valorizar o Guerreiro é, portanto, valorizar a
+            identidade cultural de Alagoas.
+        </p>
+    </section>
+
+    <footer>
+        <p>Site informativo dedicado à valorização da cultura popular alagoana.</p>
+        <p>&copy; 2026 — Projeto de Extensão | Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas</p>
+    </footer>
+
+</body>
+</html>
